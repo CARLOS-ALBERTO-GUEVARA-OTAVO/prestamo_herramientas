@@ -1,0 +1,81 @@
+.login-body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('fondo.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    background-color: rgba(0, 0, 0, 0.75); /* Caja más oscura */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    color: #f2f2f2;
+    width: 350px;
+    backdrop-filter: blur(5px); /* Efecto de desenfoque opcional */
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #ffffff;
+    text-shadow: 1px 1px 3px #000;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #e6e6e6;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-login:hover {
+    background-color: #0056b3;
+}
+
+.registro-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.registro-link a {
+    color: #fcd34d; /* Amarillo suave */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.registro-link a:hover {
+    text-decoration: underline;
+}
